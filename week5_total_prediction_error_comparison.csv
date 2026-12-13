@@ -1,0 +1,4 @@
+method,holdout_vehicle_group_months,total_absolute_error_complaint_units,MAE_complaints_per_group_month,RMSE_complaints_per_group_month
+Seasonal baseline,360,2431.5,6.754166666666666,11.341709527227366
+Poisson regression,360,2960.0918159815265,8.222477266615352,10.788679700778717
+Negative Binomial regression,360,3030.3644072533607,8.417678909037113,11.31655140181705

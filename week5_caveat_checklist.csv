@@ -1,0 +1,4 @@
+possible_issue,checked_with_current_data,what_could_change
+Complaints are not confirmed defects,No — investigation outcomes are not linked,"If complaint patterns do not correspond to later investigations, do not use the system for operational safety alerts."
+Vehicle exposure differs across groups,No — fleet or registration denominators are not included,A group with more vehicles may naturally receive more complaints; exposure-adjusted rates could change which groups receive attention.
+Raw field structure needs verification,Not fully — earlier inspection showed an apparent 51-versus-49 field mismatch,"If the positional field mapping is wrong, group definitions or analysis fields may need to be rebuilt."
