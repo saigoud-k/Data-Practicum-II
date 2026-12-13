@@ -1,7 +1,0 @@
-Panel role,Question,Suggested answer
-Executive,What decision are you asking us to make today?,"I am asking for approval of a focused validation review, not immediate deployment. The review should verify data quality, exposure information, and links to investigation outcomes."
-Skeptic,Why should we trust a model tested on only one holdout year?,"We should treat the result as preliminary. The 2024 holdout provides a time-based test, but additional holdout years are needed to assess stability."
-Skeptic,Does a higher complaint count mean a vehicle is more dangerous?,"Not necessarily. The file lacks vehicle-population denominators and linked investigation outcomes, so complaint counts cannot establish exposure-adjusted risk or confirmed defects."
-Technical reviewer,Why did the seasonal baseline perform better?,"It uses the average historical complaint count for the same vehicle group and calendar month. In this holdout, it had the lowest MAE and total absolute error, although Poisson had a lower RMSE."
-Technical reviewer,"What does 2,431.5 mean?","It is the sum of absolute differences between predicted and observed complaint counts across 360 vehicle-group months. It is a prediction-error measure, not a count of defective vehicles."
-General audience,What would happen after the validation review?,"The results would determine whether the data and complaint patterns are reliable enough for further evaluation. If the checks do not support the patterns, the analysis should not be used operationally."
