@@ -1,0 +1,18 @@
+# Data manipulation and numerical computing
+pandas
+numpy
+
+# Data visualization
+matplotlib
+
+# Statistical modeling and machine learning
+scikit-learn
+statsmodels
+scipy
+
+# Jupyter notebook environment
+jupyter
+ipykernel
+
+# Presentation and reporting utilities
+python-pptx
