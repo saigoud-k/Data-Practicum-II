@@ -1,4 +1,0 @@
-Panel question,Appendix slide,Evidence
-Is this result just based on one test year?,Monthly 2024 Holdout Prediction Error,Actual month-by-month MAE for all three approaches; generated above.
-Could higher complaint counts reflect more vehicles on the road?,Vehicle Exposure Is Not Included,State that vehicle-population and registration denominators are not in this complaint file; do not invent rates.
-How do you know the raw fields are mapped correctly?,Data Structure and Field-Mapping Limitation,Document the apparent 51-versus-49 field-count mismatch and the need to verify the official data dictionary.
