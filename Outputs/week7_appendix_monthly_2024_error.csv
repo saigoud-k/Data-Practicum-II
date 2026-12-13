@@ -1,0 +1,37 @@
+month,method,MAE
+Jan,Seasonal baseline,8.775
+Jan,Negative Binomial regression,9.699135785124456
+Jan,Poisson regression,9.09931001109648
+Feb,Seasonal baseline,11.35
+Feb,Negative Binomial regression,11.366709130106397
+Feb,Poisson regression,10.458637293736393
+Mar,Seasonal baseline,6.616666666666666
+Mar,Negative Binomial regression,8.571178498628548
+Mar,Poisson regression,8.289527814988725
+Apr,Seasonal baseline,4.791666666666667
+Apr,Negative Binomial regression,5.796793937056548
+Apr,Poisson regression,5.552887995540932
+May,Seasonal baseline,6.441666666666666
+May,Negative Binomial regression,7.6266254356797525
+May,Poisson regression,7.342776867986826
+Jun,Negative Binomial regression,8.147530395251708
+Jun,Poisson regression,7.6658255009638605
+Jun,Seasonal baseline,7.1
+Jul,Poisson regression,8.287358527863649
+Jul,Negative Binomial regression,8.403391689383447
+Jul,Seasonal baseline,5.775
+Aug,Poisson regression,8.973510009877407
+Aug,Negative Binomial regression,8.983976050654878
+Aug,Seasonal baseline,6.691666666666666
+Sep,Seasonal baseline,6.391666666666667
+Sep,Poisson regression,8.83647321593523
+Sep,Negative Binomial regression,8.82146794845757
+Oct,Poisson regression,7.451327216127422
+Oct,Negative Binomial regression,7.4569520139488885
+Oct,Seasonal baseline,4.983333333333333
+Nov,Negative Binomial regression,8.667195313691053
+Nov,Seasonal baseline,6.55
+Nov,Poisson regression,8.64631161876427
+Dec,Poisson regression,8.065781126503017
+Dec,Seasonal baseline,5.583333333333333
+Dec,Negative Binomial regression,7.4711907104621265
